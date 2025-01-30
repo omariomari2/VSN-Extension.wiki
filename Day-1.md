@@ -1,0 +1,6 @@
+# 1: Setting Up My Chrome Extension
+Today, I started my journey into Chrome extension development by studying Google's official documentation. My first task was to create the manifest.json file, which defines the extension’s metadata, permissions, and scripts. This file acts as the backbone of the extension, telling Chrome how to load and run it. I also set up the background.js file, which will handle background tasks such as event listeners and API interactions.
+
+To enhance the extension’s functionality, I implemented a service worker, which plays a crucial role in managing background processes. It allows the extension to handle network requests, store data, and operate efficiently even when the user isn’t actively interacting with it. This was an important concept to grasp, as it enables features like caching and push notifications.
+
+By the end of the day, I had a working foundation for my extension, with a structured setup in place. This initial phase helped me understand how Chrome extensions interact with the browser and how background scripts operate. Moving forward, I plan to expand the extension’s capabilities by adding user interactions and refining its functionality.
