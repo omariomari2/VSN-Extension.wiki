@@ -1,2 +1,2 @@
-# Early Development
-
+# Inspiration
+As an international student, I know the haggles of trying to secure an interview date, even for computer geeks like myself. Therefore, the need to automate the procedure is just paramount since I want to help people. I first wanted to make it a program, but to make it less complicated to use and since a lot of people like myself spend a lot of time on web browsers, I saw it better to implement it as a Chrome extension. That way, it could run in the background and provide notifications and popups when necessary.
