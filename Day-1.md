@@ -5,5 +5,5 @@ To enhance the extension’s functionality, I implemented a service worker, whic
 
 By the end of the day, I had a working foundation for my extension, with a structured setup in place. This initial phase helped me understand how Chrome extensions interact with the browser and how background scripts operate. Moving forward, I plan to expand the extension’s capabilities by adding user interactions and refining its functionality.
 
-## 2. Pop-up and UI
+# 2. Pop-up and UI
 After setting up the core functionality, I went ahead and created the HTML and CSS for the extension's popup. My prior knowledge of both languages made this process much easier compared to working with JSON and service workers. To simplify the styling, I integrated bulma.min.css, which helped me quickly structure and design the popup without writing extensive custom CSS. With this, the extension now has a basic UI, setting the stage for further improvements.
